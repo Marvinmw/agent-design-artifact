@@ -1,0 +1,7 @@
+architecture,frameworks,models,trajectories,turns,resolution_rate
+type_1,4,10,4981,63594,0.4264
+type_2,8,16,7951,99472,0.3885
+type_3,17,51,25545,1300589,0.559
+type_4,15,27,14934,603457,0.4057
+type_5,11,22,10997,426466,0.5822
+overall,43,126,64408,2493578,0.4961

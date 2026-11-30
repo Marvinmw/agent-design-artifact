@@ -1,0 +1,14 @@
+feature,K,ebar_fixed,i2,band,tau2,pos,neg,no_direction,minority,agreement,direction_class,rope05,rope10,pseudo_r2_fw,pseudo_r2_llm,ols_r2_fw,ols_r2_llm,i2_analytic,band_analytic,ebar_analytic
+cascade_rate,123,0.0487,17.22,universal,0.00064,110,0,13,0.0,100.0,stable,0/0,0/0,100.0,38.3,46.5,18.0,46.32,moderate,0.0484
+cfg_backtrack_rate,123,0.152,81.13,config-specific,0.012651,93,2,28,2.1,97.9,stable,66/0,43/0,16.5,11.4,41.3,20.5,88.76,config-specific,0.1573
+cfg_motif_entropy,123,0.1648,87.31,config-specific,0.020182,87,4,32,4.4,95.6,stable,74/2,61/2,26.7,11.7,50.3,20.4,92.15,config-specific,0.1714
+cfg_post_error_motif_ratio,123,-0.0232,51.96,moderate,0.003302,2,18,103,10.0,90.0,borderline,1/3,0/0,8.6,19.9,33.1,25.9,70.67,moderate,-0.0209
+cfg_revisit_rate,123,0.2583,83.55,config-specific,0.014208,114,0,9,0.0,100.0,stable,104/0,94/0,29.5,10.4,48.8,18.7,90.61,config-specific,0.2649
+cfg_self_loop_rate,123,0.1159,76.38,config-specific,0.00969,77,1,45,1.3,98.7,stable,54/0,24/0,27.3,8.0,45.7,18.3,85.32,config-specific,0.1187
+cfg_transition_entropy,123,0.218,86.5,config-specific,0.018372,105,2,16,1.9,98.1,stable,92/2,78/1,30.8,8.8,53.5,18.9,91.77,config-specific,0.2264
+error_rate,123,0.0063,51.13,moderate,0.003209,11,4,108,26.7,73.3,unstable,2/1,0/0,14.0,25.6,35.5,23.8,69.17,moderate,0.007
+explore_ratio,123,0.0473,84.85,config-specific,0.016973,43,14,66,24.6,75.4,unstable,22/8,9/4,3.1,-2.5,36.1,11.8,90.4,config-specific,0.0455
+mean_turns,123,0.3203,85.67,config-specific,0.016008,115,0,8,0.0,100.0,stable,112/0,107/0,52.1,-5.2,65.8,8.7,91.87,config-specific,0.3272
+modify_ratio,123,0.0308,82.86,config-specific,0.014646,40,14,69,25.9,74.1,unstable,20/7,8/6,3.1,2.6,36.4,13.8,88.67,config-specific,0.0324
+repetition_rate,123,0.0677,70.88,moderate,0.0074,45,3,75,6.2,93.8,stable,24/2,6/1,15.0,1.4,40.7,13.8,81.35,config-specific,0.0672
+test_ratio,123,-0.0931,80.31,config-specific,0.012177,3,54,66,5.3,94.7,stable,1/40,0/22,12.1,29.2,38.4,32.9,87.6,config-specific,-0.0932

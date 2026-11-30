@@ -1,0 +1,14 @@
+feature,n_configs,fw_r2,llm_r2,fw_perm_p,llm_perm_p
+explore_ratio,123,0.3606,0.1182,0.3443,0.5667
+modify_ratio,123,0.3643,0.1383,0.3283,0.4078
+test_ratio,123,0.3838,0.3294,0.2254,0.0005
+error_rate,123,0.3549,0.2382,0.3738,0.0275
+cascade_rate,123,0.4651,0.1804,0.0195,0.1279
+repetition_rate,123,0.4066,0.1375,0.1859,0.3943
+mean_turns,123,0.6577,0.0873,0.0005,0.8341
+cfg_motif_entropy,123,0.5028,0.2041,0.006,0.08
+cfg_transition_entropy,123,0.5355,0.1892,0.0025,0.1224
+cfg_self_loop_rate,123,0.4569,0.1827,0.036,0.1294
+cfg_revisit_rate,123,0.4879,0.1867,0.0115,0.1079
+cfg_backtrack_rate,123,0.4132,0.2048,0.1104,0.059
+cfg_post_error_motif_ratio,123,0.3305,0.2587,0.5162,0.01

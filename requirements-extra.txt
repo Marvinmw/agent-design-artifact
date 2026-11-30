@@ -1,0 +1,7 @@
+# Supplementary analyses (analysis/factorial/variance_decomposition.py,
+# analysis/meta/task_dependence.py, analysis/hierarchical/*.py). Version floors only;
+# the environment the paper's analyses were run in is recorded in REPRODUCE.md.
+numpy>=2.0
+scipy>=1.13
+pandas>=3.0
+statsmodels>=0.15

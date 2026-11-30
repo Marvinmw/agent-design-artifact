@@ -1,0 +1,38 @@
+MIT License
+
+Copyright (c) 2026 The Authors of "Same Signal, Different Associations: A Cross-Framework Behavioral Analysis of Software Engineering Agents"
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Notes on third-party code:
+
+The Git history of this repository contains, under
+analysis/lightweight_validation/agents/, pinned source copies of four
+third-party agent frameworks:
+
+- Agentless         (Apache-2.0)   — see agents/Agentless/LICENSE
+- mini-swe-agent    (MIT)          — see agents/mini-swe-agent/LICENSE
+- OpenHands         (MIT)          — see agents/OpenHands/LICENSE
+- SWE-agent         (MIT)          — see agents/SWE-agent/LICENSE
+
+Each of those subdirectories retains its own license file. The MIT license
+above applies only to the analysis code and outputs authored by this
+project's authors.

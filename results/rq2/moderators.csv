@@ -1,0 +1,8 @@
+pattern,n_configs,fw_r2,llm_r2,fw_perm_p,llm_perm_p
+P1_navigate_before_modify,46,0.6384,0.4329,0.0915,0.057
+P2_moderate_exploration,117,0.5359,0.1008,0.005,0.7736
+P3_shorter_cascades,112,0.3805,0.1702,0.2889,0.2699
+P4_early_recovery,115,0.2522,0.2516,0.8166,0.0745
+P5_shorter_trajectory,107,0.3718,0.1088,0.2449,0.6822
+P6_low_late_entropy,105,0.4526,0.3193,0.0625,0.0075
+P7_test_after_modify,99,0.2667,0.3281,0.7366,0.014

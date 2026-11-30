@@ -1,0 +1,44 @@
+{
+ "continuous_config_specific": 9,
+ "continuous_moderate": 3,
+ "continuous_universal": 1,
+ "band_changes": [
+  [
+   "cascade_rate",
+   "moderate",
+   "universal"
+  ],
+  [
+   "repetition_rate",
+   "config-specific",
+   "moderate"
+  ]
+ ],
+ "continuous_stable": 9,
+ "continuous_unstable": 3,
+ "continuous_borderline": [
+  "cfg_post_error_motif_ratio"
+ ],
+ "binary_stable": 2,
+ "binary_unstable": 5,
+ "no_direction_majority_continuous": [
+  "cfg_post_error_motif_ratio",
+  "error_rate",
+  "explore_ratio",
+  "modify_ratio",
+  "repetition_rate",
+  "test_ratio"
+ ],
+ "minority_ge20_continuous": [
+  "error_rate",
+  "explore_ratio",
+  "modify_ratio"
+ ],
+ "directional_total_delta0": 1222,
+ "directional_total_delta05": 754,
+ "directional_total_delta10": 524,
+ "i2_range_shape_group": [
+  76.38,
+  87.31
+ ]
+}

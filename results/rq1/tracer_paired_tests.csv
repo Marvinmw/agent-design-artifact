@@ -1,0 +1,626 @@
+tracer,framework_a,framework_b,feature,n_paired,n_nonzero,mean_diff,wilcoxon_pvalue
+claude_4_sonnet,EPAM,Lingxi,exploration_ratio,498,497,-0.057974,0.0
+claude_4_sonnet,EPAM,Lingxi,modification_ratio,498,498,0.240079,0.0
+claude_4_sonnet,EPAM,Lingxi,test_ratio,498,498,-0.094468,0.0
+claude_4_sonnet,EPAM,Lingxi,navigation_ratio,498,248,-0.014972,0.0
+claude_4_sonnet,EPAM,Lingxi,utility_ratio,498,498,-0.038511,0.0
+claude_4_sonnet,EPAM,Lingxi,error_rate,498,478,0.143708,0.0
+claude_4_sonnet,EPAM,Lingxi,cascade_rate,498,76,0.144578,0.0
+claude_4_sonnet,EPAM,Lingxi,repetition_rate,498,498,0.213417,0.0
+claude_4_sonnet,EPAM,Lingxi,mean_turns,498,498,-135.096386,0.0
+claude_4_sonnet,EPAM,Moatless,exploration_ratio,500,496,0.120729,0.0
+claude_4_sonnet,EPAM,Moatless,modification_ratio,500,495,0.087183,0.0
+claude_4_sonnet,EPAM,Moatless,test_ratio,500,499,-0.145931,0.0
+claude_4_sonnet,EPAM,Moatless,utility_ratio,500,493,-0.059883,0.0
+claude_4_sonnet,EPAM,Moatless,error_rate,500,496,-0.104839,0.0
+claude_4_sonnet,EPAM,Moatless,cascade_rate,500,215,-0.334,0.0
+claude_4_sonnet,EPAM,Moatless,repetition_rate,500,500,0.407375,0.0
+claude_4_sonnet,EPAM,Moatless,mean_turns,500,499,-22.858,0.0
+claude_4_sonnet,EPAM,OpenHands,exploration_ratio,500,497,0.189372,0.0
+claude_4_sonnet,EPAM,OpenHands,modification_ratio,500,499,0.151276,0.0
+claude_4_sonnet,EPAM,OpenHands,test_ratio,500,500,-0.272103,0.0
+claude_4_sonnet,EPAM,OpenHands,navigation_ratio,500,121,-0.005721,0.0
+claude_4_sonnet,EPAM,OpenHands,utility_ratio,500,348,-0.067109,0.0
+claude_4_sonnet,EPAM,OpenHands,error_rate,500,500,-0.500074,0.0
+claude_4_sonnet,EPAM,OpenHands,cascade_rate,500,421,-0.842,0.0
+claude_4_sonnet,EPAM,OpenHands,repetition_rate,500,500,0.450727,0.0
+claude_4_sonnet,EPAM,OpenHands,mean_turns,500,500,-45.438,0.0
+claude_4_sonnet,EPAM,Refact Agent,exploration_ratio,487,487,0.276137,0.0
+claude_4_sonnet,EPAM,Refact Agent,modification_ratio,487,487,0.323939,0.0
+claude_4_sonnet,EPAM,Refact Agent,test_ratio,487,487,-0.46388,0.0
+claude_4_sonnet,EPAM,Refact Agent,navigation_ratio,487,224,-0.0582,0.0
+claude_4_sonnet,EPAM,Refact Agent,utility_ratio,487,108,-0.013967,0.0
+claude_4_sonnet,EPAM,Refact Agent,error_rate,487,487,-0.397902,0.0
+claude_4_sonnet,EPAM,Refact Agent,cascade_rate,487,409,-0.839836,0.0
+claude_4_sonnet,EPAM,Refact Agent,repetition_rate,487,487,0.463953,0.0
+claude_4_sonnet,EPAM,Refact Agent,mean_turns,487,481,-15.798768,0.0
+claude_4_sonnet,EPAM,SWE-Agent,exploration_ratio,500,500,0.307336,0.0
+claude_4_sonnet,EPAM,SWE-Agent,modification_ratio,500,498,0.083316,0.0
+claude_4_sonnet,EPAM,SWE-Agent,test_ratio,500,500,-0.307149,0.0
+claude_4_sonnet,EPAM,SWE-Agent,navigation_ratio,500,22,-0.001712,4e-05
+claude_4_sonnet,EPAM,SWE-Agent,utility_ratio,500,494,-0.086361,0.0
+claude_4_sonnet,EPAM,SWE-Agent,error_rate,500,499,-0.044018,0.0
+claude_4_sonnet,EPAM,SWE-Agent,cascade_rate,500,152,-0.184,0.0
+claude_4_sonnet,EPAM,SWE-Agent,repetition_rate,500,500,0.510402,0.0
+claude_4_sonnet,EPAM,SWE-Agent,mean_turns,500,500,-39.78,0.0
+claude_4_sonnet,EPAM,Tools,exploration_ratio,500,500,0.496115,0.0
+claude_4_sonnet,EPAM,Tools,modification_ratio,500,499,-0.130626,0.0
+claude_4_sonnet,EPAM,Tools,test_ratio,500,500,-0.330461,0.0
+claude_4_sonnet,EPAM,Tools,navigation_ratio,500,36,-0.00237,0.0
+claude_4_sonnet,EPAM,Tools,utility_ratio,500,260,-0.037418,0.0
+claude_4_sonnet,EPAM,Tools,error_rate,500,500,-0.021305,0.0
+claude_4_sonnet,EPAM,Tools,cascade_rate,500,121,-0.066,0.0027
+claude_4_sonnet,EPAM,Tools,repetition_rate,500,500,0.513043,0.0
+claude_4_sonnet,EPAM,Tools,mean_turns,500,500,-40.362,0.0
+claude_4_sonnet,EPAM,mini-swe-agent,exploration_ratio,495,492,0.194895,0.0
+claude_4_sonnet,EPAM,mini-swe-agent,modification_ratio,495,488,0.059606,0.0
+claude_4_sonnet,EPAM,mini-swe-agent,test_ratio,495,489,-0.19788,0.0
+claude_4_sonnet,EPAM,mini-swe-agent,navigation_ratio,495,21,-0.002406,5.9e-05
+claude_4_sonnet,EPAM,mini-swe-agent,utility_ratio,495,468,-0.050607,0.0
+claude_4_sonnet,EPAM,mini-swe-agent,error_rate,495,488,-0.01616,0.000106
+claude_4_sonnet,EPAM,mini-swe-agent,cascade_rate,495,83,0.034343,0.062042
+claude_4_sonnet,EPAM,mini-swe-agent,repetition_rate,495,495,0.513469,0.0
+claude_4_sonnet,EPAM,mini-swe-agent,mean_turns,495,489,-15.682828,0.0
+claude_4_sonnet,Lingxi,Moatless,exploration_ratio,498,497,0.178408,0.0
+claude_4_sonnet,Lingxi,Moatless,modification_ratio,498,498,-0.15287,0.0
+claude_4_sonnet,Lingxi,Moatless,test_ratio,498,498,-0.05109,0.0
+claude_4_sonnet,Lingxi,Moatless,navigation_ratio,498,248,0.014972,0.0
+claude_4_sonnet,Lingxi,Moatless,utility_ratio,498,498,-0.021467,0.0
+claude_4_sonnet,Lingxi,Moatless,error_rate,498,498,-0.249152,0.0
+claude_4_sonnet,Lingxi,Moatless,cascade_rate,498,239,-0.47992,0.0
+claude_4_sonnet,Lingxi,Moatless,repetition_rate,498,498,0.193722,0.0
+claude_4_sonnet,Lingxi,Moatless,mean_turns,498,498,112.309237,0.0
+claude_4_sonnet,Lingxi,OpenHands,exploration_ratio,498,498,0.246874,0.0
+claude_4_sonnet,Lingxi,OpenHands,modification_ratio,498,497,-0.088593,0.0
+claude_4_sonnet,Lingxi,OpenHands,test_ratio,498,498,-0.177329,0.0
+claude_4_sonnet,Lingxi,OpenHands,navigation_ratio,498,298,0.009257,0.0
+claude_4_sonnet,Lingxi,OpenHands,utility_ratio,498,497,-0.028664,5e-05
+claude_4_sonnet,Lingxi,OpenHands,error_rate,498,498,-0.644331,0.0
+claude_4_sonnet,Lingxi,OpenHands,cascade_rate,498,493,-0.98996,0.0
+claude_4_sonnet,Lingxi,OpenHands,repetition_rate,498,498,0.236963,0.0
+claude_4_sonnet,Lingxi,OpenHands,mean_turns,498,498,89.648594,0.0
+claude_4_sonnet,Lingxi,Refact Agent,exploration_ratio,485,485,0.332048,0.0
+claude_4_sonnet,Lingxi,Refact Agent,modification_ratio,485,485,0.085088,0.0
+claude_4_sonnet,Lingxi,Refact Agent,test_ratio,485,485,-0.368227,0.0
+claude_4_sonnet,Lingxi,Refact Agent,navigation_ratio,485,328,-0.043765,0.0
+claude_4_sonnet,Lingxi,Refact Agent,utility_ratio,485,485,0.024803,0.0
+claude_4_sonnet,Lingxi,Refact Agent,error_rate,485,485,-0.542276,0.0
+claude_4_sonnet,Lingxi,Refact Agent,cascade_rate,485,479,-0.987629,0.0
+claude_4_sonnet,Lingxi,Refact Agent,repetition_rate,485,485,0.251983,0.0
+claude_4_sonnet,Lingxi,Refact Agent,mean_turns,485,485,118.150515,0.0
+claude_4_sonnet,Lingxi,SWE-Agent,exploration_ratio,498,498,0.364994,0.0
+claude_4_sonnet,Lingxi,SWE-Agent,modification_ratio,498,498,-0.156511,0.0
+claude_4_sonnet,Lingxi,SWE-Agent,test_ratio,498,498,-0.212437,0.0
+claude_4_sonnet,Lingxi,SWE-Agent,navigation_ratio,498,258,0.013253,0.0
+claude_4_sonnet,Lingxi,SWE-Agent,utility_ratio,498,497,-0.04804,0.0
+claude_4_sonnet,Lingxi,SWE-Agent,error_rate,498,498,-0.188185,0.0
+claude_4_sonnet,Lingxi,SWE-Agent,cascade_rate,498,166,-0.329317,0.0
+claude_4_sonnet,Lingxi,SWE-Agent,repetition_rate,498,498,0.296725,0.0
+claude_4_sonnet,Lingxi,SWE-Agent,mean_turns,498,498,95.315261,0.0
+claude_4_sonnet,Lingxi,Tools,exploration_ratio,498,498,0.553483,0.0
+claude_4_sonnet,Lingxi,Tools,modification_ratio,498,498,-0.370378,0.0
+claude_4_sonnet,Lingxi,Tools,test_ratio,498,498,-0.235729,0.0
+claude_4_sonnet,Lingxi,Tools,navigation_ratio,498,255,0.012618,0.0
+claude_4_sonnet,Lingxi,Tools,utility_ratio,498,498,0.001076,0.0
+claude_4_sonnet,Lingxi,Tools,error_rate,498,498,-0.165555,0.0
+claude_4_sonnet,Lingxi,Tools,cascade_rate,498,111,-0.210843,0.0
+claude_4_sonnet,Lingxi,Tools,repetition_rate,498,498,0.299377,0.0
+claude_4_sonnet,Lingxi,Tools,mean_turns,498,498,94.769076,0.0
+claude_4_sonnet,Lingxi,mini-swe-agent,exploration_ratio,493,493,0.253069,0.0
+claude_4_sonnet,Lingxi,mini-swe-agent,modification_ratio,493,493,-0.180287,0.0
+claude_4_sonnet,Lingxi,mini-swe-agent,test_ratio,493,493,-0.103794,0.0
+claude_4_sonnet,Lingxi,mini-swe-agent,navigation_ratio,493,254,0.012686,0.0
+claude_4_sonnet,Lingxi,mini-swe-agent,utility_ratio,493,491,-0.01235,0.0
+claude_4_sonnet,Lingxi,mini-swe-agent,error_rate,493,479,-0.160217,0.0
+claude_4_sonnet,Lingxi,mini-swe-agent,cascade_rate,493,63,-0.111562,0.0
+claude_4_sonnet,Lingxi,mini-swe-agent,repetition_rate,493,493,0.299385,0.0
+claude_4_sonnet,Lingxi,mini-swe-agent,mean_turns,493,493,119.383367,0.0
+claude_4_sonnet,Moatless,OpenHands,exploration_ratio,500,498,0.068643,0.0
+claude_4_sonnet,Moatless,OpenHands,modification_ratio,500,499,0.064092,0.0
+claude_4_sonnet,Moatless,OpenHands,test_ratio,500,498,-0.126172,0.0
+claude_4_sonnet,Moatless,OpenHands,navigation_ratio,500,121,-0.005721,0.0
+claude_4_sonnet,Moatless,OpenHands,utility_ratio,500,493,-0.007226,0.049149
+claude_4_sonnet,Moatless,OpenHands,error_rate,500,500,-0.395235,0.0
+claude_4_sonnet,Moatless,OpenHands,cascade_rate,500,254,-0.508,0.0
+claude_4_sonnet,Moatless,OpenHands,repetition_rate,500,494,0.043353,0.0
+claude_4_sonnet,Moatless,OpenHands,mean_turns,500,495,-22.58,0.0
+claude_4_sonnet,Moatless,Refact Agent,exploration_ratio,487,486,0.154509,0.0
+claude_4_sonnet,Moatless,Refact Agent,modification_ratio,487,487,0.236942,0.0
+claude_4_sonnet,Moatless,Refact Agent,test_ratio,487,487,-0.317277,0.0
+claude_4_sonnet,Moatless,Refact Agent,navigation_ratio,487,224,-0.0582,0.0
+claude_4_sonnet,Moatless,Refact Agent,utility_ratio,487,483,0.046129,0.0
+claude_4_sonnet,Moatless,Refact Agent,error_rate,487,486,-0.29269,0.0
+claude_4_sonnet,Moatless,Refact Agent,cascade_rate,487,249,-0.507187,0.0
+claude_4_sonnet,Moatless,Refact Agent,repetition_rate,487,478,0.057974,0.0
+claude_4_sonnet,Moatless,Refact Agent,mean_turns,487,475,7.090349,0.0
+claude_4_sonnet,Moatless,SWE-Agent,exploration_ratio,500,499,0.186607,0.0
+claude_4_sonnet,Moatless,SWE-Agent,modification_ratio,500,496,-0.003867,0.300879
+claude_4_sonnet,Moatless,SWE-Agent,test_ratio,500,500,-0.161218,0.0
+claude_4_sonnet,Moatless,SWE-Agent,navigation_ratio,500,22,-0.001712,4e-05
+claude_4_sonnet,Moatless,SWE-Agent,utility_ratio,500,494,-0.026478,0.0
+claude_4_sonnet,Moatless,SWE-Agent,error_rate,500,498,0.060821,0.0
+claude_4_sonnet,Moatless,SWE-Agent,cascade_rate,500,201,0.15,0.0
+claude_4_sonnet,Moatless,SWE-Agent,repetition_rate,500,480,0.103027,0.0
+claude_4_sonnet,Moatless,SWE-Agent,mean_turns,500,491,-16.922,0.0
+claude_4_sonnet,Moatless,Tools,exploration_ratio,500,500,0.375386,0.0
+claude_4_sonnet,Moatless,Tools,modification_ratio,500,500,-0.217809,0.0
+claude_4_sonnet,Moatless,Tools,test_ratio,500,500,-0.184529,0.0
+claude_4_sonnet,Moatless,Tools,navigation_ratio,500,36,-0.00237,0.0
+claude_4_sonnet,Moatless,Tools,utility_ratio,500,493,0.022465,0.0
+claude_4_sonnet,Moatless,Tools,error_rate,500,495,0.083534,0.0
+claude_4_sonnet,Moatless,Tools,cascade_rate,500,236,0.268,0.0
+claude_4_sonnet,Moatless,Tools,repetition_rate,500,478,0.105668,0.0
+claude_4_sonnet,Moatless,Tools,mean_turns,500,495,-17.504,0.0
+claude_4_sonnet,Moatless,mini-swe-agent,exploration_ratio,495,490,0.075049,0.0
+claude_4_sonnet,Moatless,mini-swe-agent,modification_ratio,495,487,-0.028033,0.0
+claude_4_sonnet,Moatless,mini-swe-agent,test_ratio,495,493,-0.052301,0.0
+claude_4_sonnet,Moatless,mini-swe-agent,navigation_ratio,495,21,-0.002406,5.9e-05
+claude_4_sonnet,Moatless,mini-swe-agent,utility_ratio,495,484,0.009303,0.0
+claude_4_sonnet,Moatless,mini-swe-agent,error_rate,495,493,0.088332,0.0
+claude_4_sonnet,Moatless,mini-swe-agent,cascade_rate,495,211,0.365657,0.0
+claude_4_sonnet,Moatless,mini-swe-agent,repetition_rate,495,474,0.105991,0.0
+claude_4_sonnet,Moatless,mini-swe-agent,mean_turns,495,475,7.125253,0.0
+claude_4_sonnet,OpenHands,Refact Agent,exploration_ratio,487,485,0.085145,0.0
+claude_4_sonnet,OpenHands,Refact Agent,modification_ratio,487,487,0.172996,0.0
+claude_4_sonnet,OpenHands,Refact Agent,test_ratio,487,485,-0.190683,0.0
+claude_4_sonnet,OpenHands,Refact Agent,navigation_ratio,487,279,-0.052656,0.0
+claude_4_sonnet,OpenHands,Refact Agent,utility_ratio,487,372,0.053549,0.0
+claude_4_sonnet,OpenHands,Refact Agent,error_rate,487,487,0.103079,0.0
+claude_4_sonnet,OpenHands,Refact Agent,repetition_rate,487,468,0.014606,0.0
+claude_4_sonnet,OpenHands,Refact Agent,mean_turns,487,482,29.367556,0.0
+claude_4_sonnet,OpenHands,SWE-Agent,exploration_ratio,500,499,0.117964,0.0
+claude_4_sonnet,OpenHands,SWE-Agent,modification_ratio,500,498,-0.06796,0.0
+claude_4_sonnet,OpenHands,SWE-Agent,test_ratio,500,498,-0.035046,0.0
+claude_4_sonnet,OpenHands,SWE-Agent,navigation_ratio,500,138,0.004009,0.0
+claude_4_sonnet,OpenHands,SWE-Agent,utility_ratio,500,494,-0.019251,0.0
+claude_4_sonnet,OpenHands,SWE-Agent,error_rate,500,500,0.456056,0.0
+claude_4_sonnet,OpenHands,SWE-Agent,cascade_rate,500,329,0.658,0.0
+claude_4_sonnet,OpenHands,SWE-Agent,repetition_rate,500,457,0.059674,0.0
+claude_4_sonnet,OpenHands,SWE-Agent,mean_turns,500,485,5.658,0.000361
+claude_4_sonnet,OpenHands,Tools,exploration_ratio,500,500,0.306743,0.0
+claude_4_sonnet,OpenHands,Tools,modification_ratio,500,500,-0.281901,0.0
+claude_4_sonnet,OpenHands,Tools,test_ratio,500,497,-0.058358,0.0
+claude_4_sonnet,OpenHands,Tools,navigation_ratio,500,143,0.003351,0.0
+claude_4_sonnet,OpenHands,Tools,utility_ratio,500,393,0.029692,0.0
+claude_4_sonnet,OpenHands,Tools,error_rate,500,500,0.478769,0.0
+claude_4_sonnet,OpenHands,Tools,cascade_rate,500,388,0.776,0.0
+claude_4_sonnet,OpenHands,Tools,repetition_rate,500,455,0.062315,0.0
+claude_4_sonnet,OpenHands,Tools,mean_turns,500,490,5.076,0.0019
+claude_4_sonnet,OpenHands,mini-swe-agent,exploration_ratio,495,491,0.006727,0.200521
+claude_4_sonnet,OpenHands,mini-swe-agent,modification_ratio,495,493,-0.092092,0.0
+claude_4_sonnet,OpenHands,mini-swe-agent,test_ratio,495,494,0.074274,0.0
+claude_4_sonnet,OpenHands,mini-swe-agent,navigation_ratio,495,130,0.003123,0.0
+claude_4_sonnet,OpenHands,mini-swe-agent,utility_ratio,495,487,0.016053,0.205654
+claude_4_sonnet,OpenHands,mini-swe-agent,error_rate,495,495,0.483684,0.0
+claude_4_sonnet,OpenHands,mini-swe-agent,cascade_rate,495,433,0.874747,0.0
+claude_4_sonnet,OpenHands,mini-swe-agent,repetition_rate,495,449,0.06227,0.0
+claude_4_sonnet,OpenHands,mini-swe-agent,mean_turns,495,493,29.476768,0.0
+claude_4_sonnet,Refact Agent,SWE-Agent,exploration_ratio,487,486,0.033665,0.0
+claude_4_sonnet,Refact Agent,SWE-Agent,modification_ratio,487,487,-0.241637,0.0
+claude_4_sonnet,Refact Agent,SWE-Agent,test_ratio,487,484,0.155297,0.0
+claude_4_sonnet,Refact Agent,SWE-Agent,navigation_ratio,487,237,0.056443,0.0
+claude_4_sonnet,Refact Agent,SWE-Agent,utility_ratio,487,483,-0.072409,0.0
+claude_4_sonnet,Refact Agent,SWE-Agent,error_rate,487,487,0.353156,0.0
+claude_4_sonnet,Refact Agent,SWE-Agent,cascade_rate,487,319,0.655031,0.0
+claude_4_sonnet,Refact Agent,SWE-Agent,repetition_rate,487,347,0.044521,0.0
+claude_4_sonnet,Refact Agent,SWE-Agent,mean_turns,487,486,-23.862423,0.0
+claude_4_sonnet,Refact Agent,Tools,exploration_ratio,487,487,0.221083,0.0
+claude_4_sonnet,Refact Agent,Tools,modification_ratio,487,487,-0.454954,0.0
+claude_4_sonnet,Refact Agent,Tools,test_ratio,487,487,0.132698,0.0
+claude_4_sonnet,Refact Agent,Tools,navigation_ratio,487,241,0.055817,0.0
+claude_4_sonnet,Refact Agent,Tools,utility_ratio,487,302,-0.023479,0.0
+claude_4_sonnet,Refact Agent,Tools,error_rate,487,487,0.37664,0.0
+claude_4_sonnet,Refact Agent,Tools,cascade_rate,487,382,0.784394,0.0
+claude_4_sonnet,Refact Agent,Tools,repetition_rate,487,344,0.047205,0.0
+claude_4_sonnet,Refact Agent,Tools,mean_turns,487,485,-24.392197,0.0
+claude_4_sonnet,Refact Agent,mini-swe-agent,exploration_ratio,482,480,-0.079109,0.0
+claude_4_sonnet,Refact Agent,mini-swe-agent,modification_ratio,482,482,-0.26535,0.0
+claude_4_sonnet,Refact Agent,mini-swe-agent,test_ratio,482,482,0.266172,0.0
+claude_4_sonnet,Refact Agent,mini-swe-agent,navigation_ratio,482,230,0.054954,0.0
+claude_4_sonnet,Refact Agent,mini-swe-agent,utility_ratio,482,457,-0.037251,0.0
+claude_4_sonnet,Refact Agent,mini-swe-agent,error_rate,482,482,0.381123,0.0
+claude_4_sonnet,Refact Agent,mini-swe-agent,cascade_rate,482,420,0.871369,0.0
+claude_4_sonnet,Refact Agent,mini-swe-agent,repetition_rate,482,339,0.047297,0.0
+claude_4_sonnet,Refact Agent,mini-swe-agent,mean_turns,482,470,0.1639,0.17699
+claude_4_sonnet,SWE-Agent,Tools,exploration_ratio,500,500,0.188779,0.0
+claude_4_sonnet,SWE-Agent,Tools,modification_ratio,500,500,-0.213942,0.0
+claude_4_sonnet,SWE-Agent,Tools,test_ratio,500,497,-0.023312,0.0
+claude_4_sonnet,SWE-Agent,Tools,navigation_ratio,500,51,-0.000659,0.02034
+claude_4_sonnet,SWE-Agent,Tools,utility_ratio,500,498,0.048943,0.0
+claude_4_sonnet,SWE-Agent,Tools,error_rate,500,500,0.022713,0.0
+claude_4_sonnet,SWE-Agent,Tools,cascade_rate,500,147,0.118,1e-06
+claude_4_sonnet,SWE-Agent,Tools,repetition_rate,500,20,0.002641,0.052161
+claude_4_sonnet,SWE-Agent,Tools,mean_turns,500,491,-0.582,0.229144
+claude_4_sonnet,SWE-Agent,mini-swe-agent,exploration_ratio,495,494,-0.111455,0.0
+claude_4_sonnet,SWE-Agent,mini-swe-agent,modification_ratio,495,491,-0.023956,0.0
+claude_4_sonnet,SWE-Agent,mini-swe-agent,test_ratio,495,494,0.109819,0.0
+claude_4_sonnet,SWE-Agent,mini-swe-agent,navigation_ratio,495,39,-0.001204,0.082276
+claude_4_sonnet,SWE-Agent,mini-swe-agent,utility_ratio,495,493,0.03502,0.0
+claude_4_sonnet,SWE-Agent,mini-swe-agent,error_rate,495,494,0.027954,0.0
+claude_4_sonnet,SWE-Agent,mini-swe-agent,cascade_rate,495,155,0.216162,0.0
+claude_4_sonnet,SWE-Agent,mini-swe-agent,repetition_rate,495,17,0.002333,0.192923
+claude_4_sonnet,SWE-Agent,mini-swe-agent,mean_turns,495,488,24.006061,0.0
+claude_4_sonnet,Tools,mini-swe-agent,exploration_ratio,495,495,-0.300347,0.0
+claude_4_sonnet,Tools,mini-swe-agent,modification_ratio,495,494,0.190364,0.0
+claude_4_sonnet,Tools,mini-swe-agent,test_ratio,495,493,0.133026,0.0
+claude_4_sonnet,Tools,mini-swe-agent,navigation_ratio,495,50,-0.000272,0.775803
+claude_4_sonnet,Tools,mini-swe-agent,utility_ratio,495,478,-0.014354,0.0
+claude_4_sonnet,Tools,mini-swe-agent,error_rate,495,490,0.005353,0.055181
+claude_4_sonnet,Tools,mini-swe-agent,cascade_rate,495,123,0.09899,1e-05
+claude_4_sonnet,Tools,mini-swe-agent,repetition_rate,495,13,-1.6e-05,1.0
+claude_4_sonnet,Tools,mini-swe-agent,mean_turns,495,491,24.557576,0.0
+claude_3_5_sonnet,Agentless,AutoCodeRover,exploration_ratio,500,491,-0.037707,9.6e-05
+claude_3_5_sonnet,Agentless,AutoCodeRover,modification_ratio,500,470,0.13944,0.0
+claude_3_5_sonnet,Agentless,AutoCodeRover,test_ratio,500,495,-0.150803,0.0
+claude_3_5_sonnet,Agentless,AutoCodeRover,utility_ratio,500,152,-0.029578,0.0
+claude_3_5_sonnet,Agentless,AutoCodeRover,error_rate,500,498,-0.354581,0.0
+claude_3_5_sonnet,Agentless,AutoCodeRover,cascade_rate,500,196,-0.392,0.0
+claude_3_5_sonnet,Agentless,AutoCodeRover,repetition_rate,500,17,-0.001782,0.000292
+claude_3_5_sonnet,Agentless,AutoCodeRover,mean_turns,500,483,-9.598,0.0
+claude_3_5_sonnet,Agentless,CodeStory,exploration_ratio,451,442,0.00878,0.015176
+claude_3_5_sonnet,Agentless,CodeStory,modification_ratio,451,440,0.111622,0.0
+claude_3_5_sonnet,Agentless,CodeStory,test_ratio,451,451,-0.135315,0.0
+claude_3_5_sonnet,Agentless,CodeStory,utility_ratio,451,451,-0.083757,0.0
+claude_3_5_sonnet,Agentless,CodeStory,error_rate,451,444,-0.290652,0.0
+claude_3_5_sonnet,Agentless,CodeStory,cascade_rate,451,187,-0.414634,0.0
+claude_3_5_sonnet,Agentless,CodeStory,repetition_rate,451,321,-0.061197,0.0
+claude_3_5_sonnet,Agentless,CodeStory,mean_turns,451,446,-33.971175,0.0
+claude_3_5_sonnet,Agentless,EPAM,exploration_ratio,500,497,-0.09327,0.0
+claude_3_5_sonnet,Agentless,EPAM,modification_ratio,500,490,0.144457,0.0
+claude_3_5_sonnet,Agentless,EPAM,test_ratio,500,493,-0.132733,0.0
+claude_3_5_sonnet,Agentless,EPAM,navigation_ratio,500,11,-0.001417,0.000977
+claude_3_5_sonnet,Agentless,EPAM,utility_ratio,500,65,-0.016177,0.0
+claude_3_5_sonnet,Agentless,EPAM,error_rate,500,492,-0.280205,0.0
+claude_3_5_sonnet,Agentless,EPAM,cascade_rate,500,95,-0.19,0.0
+claude_3_5_sonnet,Agentless,EPAM,repetition_rate,500,370,-0.113962,0.0
+claude_3_5_sonnet,Agentless,EPAM,mean_turns,500,468,-9.098,0.0
+claude_3_5_sonnet,Agentless,Learn-by-Interact,exploration_ratio,494,484,-0.214536,0.0
+claude_3_5_sonnet,Agentless,Learn-by-Interact,modification_ratio,494,494,0.491723,0.0
+claude_3_5_sonnet,Agentless,Learn-by-Interact,test_ratio,494,487,-0.294765,0.0
+claude_3_5_sonnet,Agentless,Learn-by-Interact,navigation_ratio,494,38,-0.016617,0.0
+claude_3_5_sonnet,Agentless,Learn-by-Interact,utility_ratio,494,218,-0.060046,0.0
+claude_3_5_sonnet,Agentless,Learn-by-Interact,error_rate,494,67,-0.014074,0.0
+claude_3_5_sonnet,Agentless,Learn-by-Interact,repetition_rate,494,471,-0.324211,0.0
+claude_3_5_sonnet,Agentless,Learn-by-Interact,mean_turns,494,442,-6.384615,0.0
+claude_3_5_sonnet,Agentless,OpenHands,exploration_ratio,498,489,-0.074698,0.0
+claude_3_5_sonnet,Agentless,OpenHands,modification_ratio,498,481,0.143544,0.0
+claude_3_5_sonnet,Agentless,OpenHands,test_ratio,498,494,-0.14406,0.0
+claude_3_5_sonnet,Agentless,OpenHands,navigation_ratio,498,19,-0.002054,0.000132
+claude_3_5_sonnet,Agentless,OpenHands,utility_ratio,498,104,-0.020959,0.0
+claude_3_5_sonnet,Agentless,OpenHands,error_rate,498,498,-0.631843,0.0
+claude_3_5_sonnet,Agentless,OpenHands,cascade_rate,498,438,-0.879518,0.0
+claude_3_5_sonnet,Agentless,OpenHands,repetition_rate,498,280,-0.070199,0.0
+claude_3_5_sonnet,Agentless,OpenHands,mean_turns,498,468,-15.680723,0.0
+claude_3_5_sonnet,Agentless,SWE-Agent,exploration_ratio,494,490,-0.11053,0.0
+claude_3_5_sonnet,Agentless,SWE-Agent,modification_ratio,494,470,0.157541,0.0
+claude_3_5_sonnet,Agentless,SWE-Agent,test_ratio,494,486,-0.060877,0.0
+claude_3_5_sonnet,Agentless,SWE-Agent,navigation_ratio,494,87,-0.009599,0.0
+claude_3_5_sonnet,Agentless,SWE-Agent,utility_ratio,494,492,-0.070548,0.0
+claude_3_5_sonnet,Agentless,SWE-Agent,error_rate,494,484,-0.415701,0.0
+claude_3_5_sonnet,Agentless,SWE-Agent,cascade_rate,494,332,-0.672065,0.0
+claude_3_5_sonnet,Agentless,SWE-Agent,repetition_rate,494,60,-0.00495,0.0
+claude_3_5_sonnet,Agentless,SWE-Agent,mean_turns,494,487,-23.491903,0.0
+claude_3_5_sonnet,Agentless,Tools,exploration_ratio,498,482,0.009666,0.007789
+claude_3_5_sonnet,Agentless,Tools,modification_ratio,498,463,0.093334,0.0
+claude_3_5_sonnet,Agentless,Tools,test_ratio,498,489,-0.075867,0.0
+claude_3_5_sonnet,Agentless,Tools,navigation_ratio,498,14,-0.002936,0.000973
+claude_3_5_sonnet,Agentless,Tools,utility_ratio,498,277,-0.124509,0.0
+claude_3_5_sonnet,Agentless,Tools,error_rate,498,492,-0.326934,0.0
+claude_3_5_sonnet,Agentless,Tools,cascade_rate,498,157,-0.315261,0.0
+claude_3_5_sonnet,Agentless,Tools,repetition_rate,498,13,-0.001729,0.000244
+claude_3_5_sonnet,Agentless,Tools,mean_turns,498,462,-7.259036,0.0
+claude_3_5_sonnet,AutoCodeRover,CodeStory,exploration_ratio,451,448,0.041985,5.3e-05
+claude_3_5_sonnet,AutoCodeRover,CodeStory,modification_ratio,451,447,-0.024757,7.2e-05
+claude_3_5_sonnet,AutoCodeRover,CodeStory,test_ratio,451,448,0.018156,0.000982
+claude_3_5_sonnet,AutoCodeRover,CodeStory,navigation_ratio,451,12,0.000553,0.049805
+claude_3_5_sonnet,AutoCodeRover,CodeStory,utility_ratio,451,451,-0.054472,0.0
+claude_3_5_sonnet,AutoCodeRover,CodeStory,error_rate,451,448,0.066895,0.0
+claude_3_5_sonnet,AutoCodeRover,CodeStory,cascade_rate,451,172,-0.008869,0.760368
+claude_3_5_sonnet,AutoCodeRover,CodeStory,repetition_rate,451,326,-0.059222,0.0
+claude_3_5_sonnet,AutoCodeRover,CodeStory,mean_turns,451,450,-24.436807,0.0
+claude_3_5_sonnet,AutoCodeRover,EPAM,exploration_ratio,500,494,-0.055562,0.0
+claude_3_5_sonnet,AutoCodeRover,EPAM,modification_ratio,500,486,0.005017,0.241709
+claude_3_5_sonnet,AutoCodeRover,EPAM,test_ratio,500,488,0.018071,0.002948
+claude_3_5_sonnet,AutoCodeRover,EPAM,navigation_ratio,500,20,-0.000527,0.736831
+claude_3_5_sonnet,AutoCodeRover,EPAM,utility_ratio,500,192,0.013401,5e-05
+claude_3_5_sonnet,AutoCodeRover,EPAM,error_rate,500,487,0.074375,0.0
+claude_3_5_sonnet,AutoCodeRover,EPAM,cascade_rate,500,203,0.202,0.0
+claude_3_5_sonnet,AutoCodeRover,EPAM,repetition_rate,500,373,-0.11218,0.0
+claude_3_5_sonnet,AutoCodeRover,EPAM,mean_turns,500,476,0.5,0.364528
+claude_3_5_sonnet,AutoCodeRover,Learn-by-Interact,exploration_ratio,494,484,-0.176639,0.0
+claude_3_5_sonnet,AutoCodeRover,Learn-by-Interact,modification_ratio,494,494,0.35259,0.0
+claude_3_5_sonnet,AutoCodeRover,Learn-by-Interact,test_ratio,494,486,-0.143577,0.0
+claude_3_5_sonnet,AutoCodeRover,Learn-by-Interact,navigation_ratio,494,46,-0.015716,1e-06
+claude_3_5_sonnet,AutoCodeRover,Learn-by-Interact,utility_ratio,494,301,-0.030847,0.0
+claude_3_5_sonnet,AutoCodeRover,Learn-by-Interact,error_rate,494,493,0.341525,0.0
+claude_3_5_sonnet,AutoCodeRover,Learn-by-Interact,cascade_rate,494,190,0.384615,0.0
+claude_3_5_sonnet,AutoCodeRover,Learn-by-Interact,repetition_rate,494,474,-0.322407,0.0
+claude_3_5_sonnet,AutoCodeRover,Learn-by-Interact,mean_turns,494,474,3.182186,0.0
+claude_3_5_sonnet,AutoCodeRover,OpenHands,exploration_ratio,498,486,-0.037123,0.000119
+claude_3_5_sonnet,AutoCodeRover,OpenHands,modification_ratio,498,487,0.004189,0.148766
+claude_3_5_sonnet,AutoCodeRover,OpenHands,test_ratio,498,482,0.007024,0.421937
+claude_3_5_sonnet,AutoCodeRover,OpenHands,navigation_ratio,498,28,-0.001161,0.113451
+claude_3_5_sonnet,AutoCodeRover,OpenHands,utility_ratio,498,215,0.008549,0.02011
+claude_3_5_sonnet,AutoCodeRover,OpenHands,error_rate,498,497,-0.277263,0.0
+claude_3_5_sonnet,AutoCodeRover,OpenHands,cascade_rate,498,282,-0.485944,0.0
+claude_3_5_sonnet,AutoCodeRover,OpenHands,repetition_rate,498,285,-0.068475,0.0
+claude_3_5_sonnet,AutoCodeRover,OpenHands,mean_turns,498,472,-6.082329,5.7e-05
+claude_3_5_sonnet,AutoCodeRover,SWE-Agent,exploration_ratio,494,490,-0.072235,0.0
+claude_3_5_sonnet,AutoCodeRover,SWE-Agent,modification_ratio,494,483,0.017867,0.011451
+claude_3_5_sonnet,AutoCodeRover,SWE-Agent,test_ratio,494,488,0.08933,0.0
+claude_3_5_sonnet,AutoCodeRover,SWE-Agent,navigation_ratio,494,93,-0.008698,0.0
+claude_3_5_sonnet,AutoCodeRover,SWE-Agent,utility_ratio,494,490,-0.040737,0.0
+claude_3_5_sonnet,AutoCodeRover,SWE-Agent,error_rate,494,492,-0.061003,0.0
+claude_3_5_sonnet,AutoCodeRover,SWE-Agent,cascade_rate,494,251,-0.281377,0.0
+claude_3_5_sonnet,AutoCodeRover,SWE-Agent,repetition_rate,494,74,-0.003146,0.000191
+claude_3_5_sonnet,AutoCodeRover,SWE-Agent,mean_turns,494,485,-14.006073,0.0
+claude_3_5_sonnet,AutoCodeRover,Tools,exploration_ratio,498,495,0.046986,0.0
+claude_3_5_sonnet,AutoCodeRover,Tools,modification_ratio,498,481,-0.046018,0.0
+claude_3_5_sonnet,AutoCodeRover,Tools,test_ratio,498,494,0.075093,0.0
+claude_3_5_sonnet,AutoCodeRover,Tools,navigation_ratio,498,23,-0.002042,0.055305
+claude_3_5_sonnet,AutoCodeRover,Tools,utility_ratio,498,341,-0.094812,0.0
+claude_3_5_sonnet,AutoCodeRover,Tools,error_rate,498,485,0.027586,0.001865
+claude_3_5_sonnet,AutoCodeRover,Tools,cascade_rate,498,214,0.076305,0.009387
+claude_3_5_sonnet,AutoCodeRover,Tools,repetition_rate,498,30,6e-05,0.749782
+claude_3_5_sonnet,AutoCodeRover,Tools,mean_turns,498,480,2.335341,0.0
+claude_3_5_sonnet,CodeStory,EPAM,exploration_ratio,451,446,-0.097711,0.0
+claude_3_5_sonnet,CodeStory,EPAM,modification_ratio,451,445,0.030039,0.0
+claude_3_5_sonnet,CodeStory,EPAM,test_ratio,451,442,-0.00015,0.655041
+claude_3_5_sonnet,CodeStory,EPAM,navigation_ratio,451,12,-0.001316,0.009277
+claude_3_5_sonnet,CodeStory,EPAM,utility_ratio,451,450,0.068636,0.0
+claude_3_5_sonnet,CodeStory,EPAM,error_rate,451,442,0.008215,0.297571
+claude_3_5_sonnet,CodeStory,EPAM,cascade_rate,451,159,0.232816,0.0
+claude_3_5_sonnet,CodeStory,EPAM,repetition_rate,451,403,-0.05029,0.0
+claude_3_5_sonnet,CodeStory,EPAM,mean_turns,451,443,25.532151,0.0
+claude_3_5_sonnet,CodeStory,Learn-by-Interact,exploration_ratio,445,443,-0.220078,0.0
+claude_3_5_sonnet,CodeStory,Learn-by-Interact,modification_ratio,445,445,0.379412,0.0
+claude_3_5_sonnet,CodeStory,Learn-by-Interact,test_ratio,445,442,-0.163201,0.0
+claude_3_5_sonnet,CodeStory,Learn-by-Interact,navigation_ratio,445,36,-0.01524,0.0
+claude_3_5_sonnet,CodeStory,Learn-by-Interact,utility_ratio,445,441,0.024049,0.0
+claude_3_5_sonnet,CodeStory,Learn-by-Interact,error_rate,445,437,0.275045,0.0
+claude_3_5_sonnet,CodeStory,Learn-by-Interact,cascade_rate,445,180,0.4,0.0
+claude_3_5_sonnet,CodeStory,Learn-by-Interact,repetition_rate,445,443,-0.264052,0.0
+claude_3_5_sonnet,CodeStory,Learn-by-Interact,mean_turns,445,437,27.741573,0.0
+claude_3_5_sonnet,CodeStory,OpenHands,exploration_ratio,449,446,-0.083143,0.0
+claude_3_5_sonnet,CodeStory,OpenHands,modification_ratio,449,444,0.033461,0.0
+claude_3_5_sonnet,CodeStory,OpenHands,test_ratio,449,444,-0.01092,0.003242
+claude_3_5_sonnet,CodeStory,OpenHands,navigation_ratio,449,20,-0.00204,0.000679
+claude_3_5_sonnet,CodeStory,OpenHands,utility_ratio,449,449,0.063517,0.0
+claude_3_5_sonnet,CodeStory,OpenHands,error_rate,449,449,-0.344216,0.0
+claude_3_5_sonnet,CodeStory,OpenHands,cascade_rate,449,236,-0.463252,0.0
+claude_3_5_sonnet,CodeStory,OpenHands,repetition_rate,449,367,-0.00508,0.787389
+claude_3_5_sonnet,CodeStory,OpenHands,mean_turns,449,444,19.910913,0.0
+claude_3_5_sonnet,CodeStory,SWE-Agent,exploration_ratio,446,445,-0.114598,0.0
+claude_3_5_sonnet,CodeStory,SWE-Agent,modification_ratio,446,445,0.043513,0.0
+claude_3_5_sonnet,CodeStory,SWE-Agent,test_ratio,446,443,0.074751,0.0
+claude_3_5_sonnet,CodeStory,SWE-Agent,navigation_ratio,446,84,-0.009718,0.0
+claude_3_5_sonnet,CodeStory,SWE-Agent,utility_ratio,446,439,0.011233,0.0
+claude_3_5_sonnet,CodeStory,SWE-Agent,error_rate,446,443,-0.131504,0.0
+claude_3_5_sonnet,CodeStory,SWE-Agent,cascade_rate,446,220,-0.264574,0.0
+claude_3_5_sonnet,CodeStory,SWE-Agent,repetition_rate,446,335,0.056404,0.0
+claude_3_5_sonnet,CodeStory,SWE-Agent,mean_turns,446,440,11.156951,0.0
+claude_3_5_sonnet,CodeStory,Tools,exploration_ratio,449,441,3e-05,0.713985
+claude_3_5_sonnet,CodeStory,Tools,modification_ratio,449,438,-0.015344,0.004331
+claude_3_5_sonnet,CodeStory,Tools,test_ratio,449,444,0.057416,0.0
+claude_3_5_sonnet,CodeStory,Tools,navigation_ratio,449,16,-0.002985,0.002694
+claude_3_5_sonnet,CodeStory,Tools,utility_ratio,449,446,-0.040554,4.4e-05
+claude_3_5_sonnet,CodeStory,Tools,error_rate,449,440,-0.03769,0.0
+claude_3_5_sonnet,CodeStory,Tools,cascade_rate,449,168,0.106904,0.000213
+claude_3_5_sonnet,CodeStory,Tools,repetition_rate,449,320,0.059325,0.0
+claude_3_5_sonnet,CodeStory,Tools,mean_turns,449,442,27.505568,0.0
+claude_3_5_sonnet,EPAM,Learn-by-Interact,exploration_ratio,494,481,-0.12111,0.0
+claude_3_5_sonnet,EPAM,Learn-by-Interact,modification_ratio,494,494,0.347021,0.0
+claude_3_5_sonnet,EPAM,Learn-by-Interact,test_ratio,494,476,-0.162056,0.0
+claude_3_5_sonnet,EPAM,Learn-by-Interact,navigation_ratio,494,48,-0.015183,2e-06
+claude_3_5_sonnet,EPAM,Learn-by-Interact,utility_ratio,494,253,-0.043786,0.0
+claude_3_5_sonnet,EPAM,Learn-by-Interact,error_rate,494,485,0.266178,0.0
+claude_3_5_sonnet,EPAM,Learn-by-Interact,cascade_rate,494,95,0.184211,0.0
+claude_3_5_sonnet,EPAM,Learn-by-Interact,repetition_rate,494,481,-0.210069,0.0
+claude_3_5_sonnet,EPAM,Learn-by-Interact,mean_turns,494,466,2.710526,0.0
+claude_3_5_sonnet,EPAM,OpenHands,exploration_ratio,498,475,0.019021,0.008816
+claude_3_5_sonnet,EPAM,OpenHands,modification_ratio,498,470,-0.00123,0.88409
+claude_3_5_sonnet,EPAM,OpenHands,test_ratio,498,464,-0.011101,0.004295
+claude_3_5_sonnet,EPAM,OpenHands,navigation_ratio,498,26,-0.000631,0.098725
+claude_3_5_sonnet,EPAM,OpenHands,utility_ratio,498,144,-0.005097,0.034169
+claude_3_5_sonnet,EPAM,OpenHands,error_rate,498,498,-0.352128,0.0
+claude_3_5_sonnet,EPAM,OpenHands,cascade_rate,498,354,-0.690763,0.0
+claude_3_5_sonnet,EPAM,OpenHands,repetition_rate,498,420,0.043974,0.0
+claude_3_5_sonnet,EPAM,OpenHands,mean_turns,498,457,-6.624498,0.0
+claude_3_5_sonnet,EPAM,SWE-Agent,exploration_ratio,494,487,-0.018054,0.124434
+claude_3_5_sonnet,EPAM,SWE-Agent,modification_ratio,494,487,0.013479,0.284143
+claude_3_5_sonnet,EPAM,SWE-Agent,test_ratio,494,473,0.072031,0.0
+claude_3_5_sonnet,EPAM,SWE-Agent,navigation_ratio,494,95,-0.008164,0.0
+claude_3_5_sonnet,EPAM,SWE-Agent,utility_ratio,494,492,-0.054175,0.0
+claude_3_5_sonnet,EPAM,SWE-Agent,error_rate,494,484,-0.135558,0.0
+claude_3_5_sonnet,EPAM,SWE-Agent,cascade_rate,494,280,-0.481781,0.0
+claude_3_5_sonnet,EPAM,SWE-Agent,repetition_rate,494,380,0.108816,0.0
+claude_3_5_sonnet,EPAM,SWE-Agent,mean_turns,494,477,-14.425101,0.0
+claude_3_5_sonnet,EPAM,Tools,exploration_ratio,498,478,0.103826,0.0
+claude_3_5_sonnet,EPAM,Tools,modification_ratio,498,476,-0.051638,0.0
+claude_3_5_sonnet,EPAM,Tools,test_ratio,498,478,0.056415,0.0
+claude_3_5_sonnet,EPAM,Tools,navigation_ratio,498,23,-0.001513,0.059229
+claude_3_5_sonnet,EPAM,Tools,utility_ratio,498,301,-0.108267,0.0
+claude_3_5_sonnet,EPAM,Tools,error_rate,498,468,-0.046627,0.0
+claude_3_5_sonnet,EPAM,Tools,cascade_rate,498,152,-0.124498,0.0
+claude_3_5_sonnet,EPAM,Tools,repetition_rate,498,372,0.112691,0.0
+claude_3_5_sonnet,EPAM,Tools,mean_turns,498,460,1.845382,0.0
+claude_3_5_sonnet,Learn-by-Interact,OpenHands,exploration_ratio,492,485,0.139067,0.0
+claude_3_5_sonnet,Learn-by-Interact,OpenHands,modification_ratio,492,492,-0.34764,0.0
+claude_3_5_sonnet,Learn-by-Interact,OpenHands,test_ratio,492,476,0.150875,0.0
+claude_3_5_sonnet,Learn-by-Interact,OpenHands,navigation_ratio,492,54,0.014366,6.3e-05
+claude_3_5_sonnet,Learn-by-Interact,OpenHands,utility_ratio,492,262,0.039226,0.0
+claude_3_5_sonnet,Learn-by-Interact,OpenHands,error_rate,492,492,-0.61829,0.0
+claude_3_5_sonnet,Learn-by-Interact,OpenHands,cascade_rate,492,431,-0.871951,0.0
+claude_3_5_sonnet,Learn-by-Interact,OpenHands,repetition_rate,492,480,0.25433,0.0
+claude_3_5_sonnet,Learn-by-Interact,OpenHands,mean_turns,492,477,-9.296748,0.0
+claude_3_5_sonnet,Learn-by-Interact,SWE-Agent,exploration_ratio,488,480,0.103562,0.0
+claude_3_5_sonnet,Learn-by-Interact,SWE-Agent,modification_ratio,488,486,-0.33382,0.0
+claude_3_5_sonnet,Learn-by-Interact,SWE-Agent,test_ratio,488,479,0.234101,0.0
+claude_3_5_sonnet,Learn-by-Interact,SWE-Agent,navigation_ratio,488,113,0.007263,0.342244
+claude_3_5_sonnet,Learn-by-Interact,SWE-Agent,utility_ratio,488,483,-0.011146,3e-06
+claude_3_5_sonnet,Learn-by-Interact,SWE-Agent,error_rate,488,478,-0.40099,0.0
+claude_3_5_sonnet,Learn-by-Interact,SWE-Agent,cascade_rate,488,323,-0.661885,0.0
+claude_3_5_sonnet,Learn-by-Interact,SWE-Agent,repetition_rate,488,468,0.319905,0.0
+claude_3_5_sonnet,Learn-by-Interact,SWE-Agent,mean_turns,488,476,-17.145492,0.0
+claude_3_5_sonnet,Learn-by-Interact,Tools,exploration_ratio,492,484,0.223702,0.0
+claude_3_5_sonnet,Learn-by-Interact,Tools,modification_ratio,492,490,-0.397922,0.0
+claude_3_5_sonnet,Learn-by-Interact,Tools,test_ratio,492,476,0.217503,0.0
+claude_3_5_sonnet,Learn-by-Interact,Tools,navigation_ratio,492,47,0.014502,3.5e-05
+claude_3_5_sonnet,Learn-by-Interact,Tools,utility_ratio,492,346,-0.063883,0.0
+claude_3_5_sonnet,Learn-by-Interact,Tools,error_rate,492,486,-0.313192,0.0
+claude_3_5_sonnet,Learn-by-Interact,Tools,cascade_rate,492,157,-0.310976,0.0
+claude_3_5_sonnet,Learn-by-Interact,Tools,repetition_rate,492,469,0.321831,0.0
+claude_3_5_sonnet,Learn-by-Interact,Tools,mean_turns,492,459,-0.786585,0.425084
+claude_3_5_sonnet,OpenHands,SWE-Agent,exploration_ratio,492,485,-0.035114,0.001202
+claude_3_5_sonnet,OpenHands,SWE-Agent,modification_ratio,492,483,0.013627,0.206028
+claude_3_5_sonnet,OpenHands,SWE-Agent,test_ratio,492,480,0.082722,0.0
+claude_3_5_sonnet,OpenHands,SWE-Agent,navigation_ratio,492,103,-0.007506,0.0
+claude_3_5_sonnet,OpenHands,SWE-Agent,utility_ratio,492,489,-0.049511,0.0
+claude_3_5_sonnet,OpenHands,SWE-Agent,error_rate,492,489,0.215276,0.0
+claude_3_5_sonnet,OpenHands,SWE-Agent,cascade_rate,492,161,0.205285,0.0
+claude_3_5_sonnet,OpenHands,SWE-Agent,repetition_rate,492,303,0.065534,0.0
+claude_3_5_sonnet,OpenHands,SWE-Agent,mean_turns,492,475,-7.79878,0.0
+claude_3_5_sonnet,OpenHands,Tools,exploration_ratio,496,482,0.085446,0.0
+claude_3_5_sonnet,OpenHands,Tools,modification_ratio,496,475,-0.051483,0.0
+claude_3_5_sonnet,OpenHands,Tools,test_ratio,496,473,0.067368,0.0
+claude_3_5_sonnet,OpenHands,Tools,navigation_ratio,496,29,-0.000549,0.85416
+claude_3_5_sonnet,OpenHands,Tools,utility_ratio,496,306,-0.102875,0.0
+claude_3_5_sonnet,OpenHands,Tools,error_rate,496,494,0.305564,0.0
+claude_3_5_sonnet,OpenHands,Tools,cascade_rate,496,303,0.5625,0.0
+claude_3_5_sonnet,OpenHands,Tools,repetition_rate,496,278,0.068294,0.0
+claude_3_5_sonnet,OpenHands,Tools,mean_turns,496,465,8.125,0.0
+claude_3_5_sonnet,SWE-Agent,Tools,exploration_ratio,492,478,0.119984,0.0
+claude_3_5_sonnet,SWE-Agent,Tools,modification_ratio,492,480,-0.063861,0.0
+claude_3_5_sonnet,SWE-Agent,Tools,test_ratio,492,457,-0.016218,0.053934
+claude_3_5_sonnet,SWE-Agent,Tools,navigation_ratio,492,98,0.006666,0.0
+claude_3_5_sonnet,SWE-Agent,Tools,utility_ratio,492,491,-0.052899,0.0
+claude_3_5_sonnet,SWE-Agent,Tools,error_rate,492,480,0.088262,0.0
+claude_3_5_sonnet,SWE-Agent,Tools,cascade_rate,492,258,0.353659,0.0
+claude_3_5_sonnet,SWE-Agent,Tools,repetition_rate,492,72,0.00322,2.8e-05
+claude_3_5_sonnet,SWE-Agent,Tools,mean_turns,492,474,16.239837,0.0
+gpt_4o_2024,Agentless,EPAM,exploration_ratio,500,500,-0.377387,0.0
+gpt_4o_2024,Agentless,EPAM,modification_ratio,500,466,0.177387,0.0
+gpt_4o_2024,Agentless,EPAM,test_ratio,500,500,0.1,0.0
+gpt_4o_2024,Agentless,EPAM,error_rate,500,486,-0.488726,0.0
+gpt_4o_2024,Agentless,EPAM,cascade_rate,500,179,-0.358,0.0
+gpt_4o_2024,Agentless,EPAM,repetition_rate,500,65,-0.030919,0.0
+gpt_4o_2024,Agentless,EPAM,mean_turns,500,493,4.61,0.0
+gpt_4o_2024,Agentless,MASAI,exploration_ratio,499,496,-0.161243,0.0
+gpt_4o_2024,Agentless,MASAI,modification_ratio,499,498,0.259513,0.0
+gpt_4o_2024,Agentless,MASAI,test_ratio,499,496,-0.107539,0.0
+gpt_4o_2024,Agentless,MASAI,navigation_ratio,499,17,-0.00138,0.000292
+gpt_4o_2024,Agentless,MASAI,utility_ratio,499,499,-0.081983,0.0
+gpt_4o_2024,Agentless,MASAI,error_rate,499,460,-0.043353,0.0
+gpt_4o_2024,Agentless,MASAI,repetition_rate,499,466,-0.148786,0.0
+gpt_4o_2024,Agentless,MASAI,mean_turns,499,499,-32.232465,0.0
+gpt_4o_2024,Agentless,Navie,exploration_ratio,500,500,-0.545621,0.0
+gpt_4o_2024,Agentless,Navie,modification_ratio,500,500,0.456093,0.0
+gpt_4o_2024,Agentless,Navie,test_ratio,500,500,0.1,0.0
+gpt_4o_2024,Agentless,Navie,utility_ratio,500,191,-0.017563,0.0
+gpt_4o_2024,Agentless,Navie,error_rate,500,330,-0.140284,0.0
+gpt_4o_2024,Agentless,Navie,cascade_rate,500,245,-0.49,0.0
+gpt_4o_2024,Agentless,Navie,repetition_rate,500,121,-0.008553,0.0
+gpt_4o_2024,Agentless,Navie,mean_turns,500,500,-137.16,0.0
+gpt_4o_2024,Agentless,SWE-Agent,exploration_ratio,465,459,0.023462,3.4e-05
+gpt_4o_2024,Agentless,SWE-Agent,modification_ratio,465,441,0.022531,0.000923
+gpt_4o_2024,Agentless,SWE-Agent,test_ratio,465,458,-0.060794,0.0
+gpt_4o_2024,Agentless,SWE-Agent,navigation_ratio,465,44,-0.006826,0.0
+gpt_4o_2024,Agentless,SWE-Agent,utility_ratio,465,462,-0.074708,0.0
+gpt_4o_2024,Agentless,SWE-Agent,error_rate,465,452,-0.433428,0.0
+gpt_4o_2024,Agentless,SWE-Agent,cascade_rate,465,280,-0.602151,0.0
+gpt_4o_2024,Agentless,SWE-Agent,repetition_rate,465,188,-0.116139,0.0
+gpt_4o_2024,Agentless,SWE-Agent,mean_turns,465,457,-28.870968,0.0
+gpt_4o_2024,Agentless,mini-swe-agent,exploration_ratio,490,489,-0.080572,0.0
+gpt_4o_2024,Agentless,mini-swe-agent,modification_ratio,490,489,0.18008,0.0
+gpt_4o_2024,Agentless,mini-swe-agent,test_ratio,490,475,-0.137096,0.0
+gpt_4o_2024,Agentless,mini-swe-agent,utility_ratio,490,336,-0.051553,0.0
+gpt_4o_2024,Agentless,mini-swe-agent,error_rate,490,468,-0.271136,0.0
+gpt_4o_2024,Agentless,mini-swe-agent,cascade_rate,490,62,-0.126531,0.0
+gpt_4o_2024,Agentless,mini-swe-agent,repetition_rate,490,18,-0.002421,8e-06
+gpt_4o_2024,Agentless,mini-swe-agent,mean_turns,490,477,-51.661224,0.0
+gpt_4o_2024,EPAM,MASAI,exploration_ratio,499,493,0.215999,0.0
+gpt_4o_2024,EPAM,MASAI,modification_ratio,499,493,0.082271,0.0
+gpt_4o_2024,EPAM,MASAI,test_ratio,499,499,-0.207539,0.0
+gpt_4o_2024,EPAM,MASAI,navigation_ratio,499,17,-0.00138,0.000292
+gpt_4o_2024,EPAM,MASAI,utility_ratio,499,499,-0.081983,0.0
+gpt_4o_2024,EPAM,MASAI,error_rate,499,498,0.44535,0.0
+gpt_4o_2024,EPAM,MASAI,cascade_rate,499,179,0.358717,0.0
+gpt_4o_2024,EPAM,MASAI,repetition_rate,499,469,-0.117805,0.0
+gpt_4o_2024,EPAM,MASAI,mean_turns,499,499,-36.839679,0.0
+gpt_4o_2024,EPAM,Navie,exploration_ratio,500,496,-0.168234,0.0
+gpt_4o_2024,EPAM,Navie,modification_ratio,500,499,0.278706,0.0
+gpt_4o_2024,EPAM,Navie,utility_ratio,500,191,-0.017563,0.0
+gpt_4o_2024,EPAM,Navie,error_rate,500,491,0.348442,0.0
+gpt_4o_2024,EPAM,Navie,cascade_rate,500,204,-0.132,4e-06
+gpt_4o_2024,EPAM,Navie,repetition_rate,500,168,0.022366,0.012218
+gpt_4o_2024,EPAM,Navie,mean_turns,500,500,-141.77,0.0
+gpt_4o_2024,EPAM,SWE-Agent,exploration_ratio,465,463,0.400738,0.0
+gpt_4o_2024,EPAM,SWE-Agent,modification_ratio,465,454,-0.154744,0.0
+gpt_4o_2024,EPAM,SWE-Agent,test_ratio,465,424,-0.160794,0.0
+gpt_4o_2024,EPAM,SWE-Agent,navigation_ratio,465,44,-0.006826,0.0
+gpt_4o_2024,EPAM,SWE-Agent,utility_ratio,465,462,-0.074708,0.0
+gpt_4o_2024,EPAM,SWE-Agent,error_rate,465,458,0.052482,0.000369
+gpt_4o_2024,EPAM,SWE-Agent,cascade_rate,465,255,-0.255914,0.0
+gpt_4o_2024,EPAM,SWE-Agent,repetition_rate,465,220,-0.086901,0.0
+gpt_4o_2024,EPAM,SWE-Agent,mean_turns,465,463,-33.615054,0.0
+gpt_4o_2024,EPAM,mini-swe-agent,exploration_ratio,490,486,0.297714,0.0
+gpt_4o_2024,EPAM,mini-swe-agent,modification_ratio,490,478,0.001793,0.40577
+gpt_4o_2024,EPAM,mini-swe-agent,test_ratio,490,456,-0.237096,0.0
+gpt_4o_2024,EPAM,mini-swe-agent,utility_ratio,490,336,-0.051553,0.0
+gpt_4o_2024,EPAM,mini-swe-agent,error_rate,490,483,0.21923,0.0
+gpt_4o_2024,EPAM,mini-swe-agent,cascade_rate,490,197,0.234694,0.0
+gpt_4o_2024,EPAM,mini-swe-agent,repetition_rate,490,80,0.028721,0.0
+gpt_4o_2024,EPAM,mini-swe-agent,mean_turns,490,489,-56.244898,0.0
+gpt_4o_2024,MASAI,Navie,exploration_ratio,499,499,-0.384194,0.0
+gpt_4o_2024,MASAI,Navie,modification_ratio,499,499,0.196493,0.0
+gpt_4o_2024,MASAI,Navie,test_ratio,499,499,0.207539,0.0
+gpt_4o_2024,MASAI,Navie,navigation_ratio,499,17,0.00138,0.000292
+gpt_4o_2024,MASAI,Navie,utility_ratio,499,498,0.064385,0.0
+gpt_4o_2024,MASAI,Navie,error_rate,499,486,-0.097212,0.0
+gpt_4o_2024,MASAI,Navie,cascade_rate,499,245,-0.490982,0.0
+gpt_4o_2024,MASAI,Navie,repetition_rate,499,476,0.140215,0.0
+gpt_4o_2024,MASAI,Navie,mean_turns,499,495,-105.158317,0.0
+gpt_4o_2024,MASAI,SWE-Agent,exploration_ratio,464,459,0.180743,0.0
+gpt_4o_2024,MASAI,SWE-Agent,modification_ratio,464,463,-0.236953,0.0
+gpt_4o_2024,MASAI,SWE-Agent,test_ratio,464,460,0.050624,0.0
+gpt_4o_2024,MASAI,SWE-Agent,navigation_ratio,464,57,-0.005259,0.000151
+gpt_4o_2024,MASAI,SWE-Agent,utility_ratio,464,463,0.006895,0.0
+gpt_4o_2024,MASAI,SWE-Agent,error_rate,464,461,-0.391701,0.0
+gpt_4o_2024,MASAI,SWE-Agent,cascade_rate,464,279,-0.601293,0.0
+gpt_4o_2024,MASAI,SWE-Agent,repetition_rate,464,447,0.030826,0.0
+gpt_4o_2024,MASAI,SWE-Agent,mean_turns,464,461,3.670259,0.010467
+gpt_4o_2024,MASAI,mini-swe-agent,exploration_ratio,489,487,0.081503,0.0
+gpt_4o_2024,MASAI,mini-swe-agent,modification_ratio,489,487,-0.079772,0.0
+gpt_4o_2024,MASAI,mini-swe-agent,test_ratio,489,486,-0.029619,0.000118
+gpt_4o_2024,MASAI,mini-swe-agent,navigation_ratio,489,24,0.000553,0.141094
+gpt_4o_2024,MASAI,mini-swe-agent,utility_ratio,489,486,0.0301,0.0
+gpt_4o_2024,MASAI,mini-swe-agent,error_rate,489,489,-0.227809,0.0
+gpt_4o_2024,MASAI,mini-swe-agent,cascade_rate,489,62,-0.126789,0.0
+gpt_4o_2024,MASAI,mini-swe-agent,repetition_rate,489,458,0.146182,0.0
+gpt_4o_2024,MASAI,mini-swe-agent,mean_turns,489,486,-19.564417,0.0
+gpt_4o_2024,Navie,SWE-Agent,exploration_ratio,465,465,0.567118,0.0
+gpt_4o_2024,Navie,SWE-Agent,modification_ratio,465,464,-0.431997,0.0
+gpt_4o_2024,Navie,SWE-Agent,test_ratio,465,424,-0.160794,0.0
+gpt_4o_2024,Navie,SWE-Agent,navigation_ratio,465,44,-0.006826,0.0
+gpt_4o_2024,Navie,SWE-Agent,utility_ratio,465,463,-0.056592,0.0
+gpt_4o_2024,Navie,SWE-Agent,error_rate,465,456,-0.289952,0.0
+gpt_4o_2024,Navie,SWE-Agent,cascade_rate,465,228,-0.098925,0.002316
+gpt_4o_2024,Navie,SWE-Agent,repetition_rate,465,256,-0.107058,0.0
+gpt_4o_2024,Navie,SWE-Agent,mean_turns,465,461,105.236559,0.0
+gpt_4o_2024,Navie,mini-swe-agent,exploration_ratio,490,489,0.465551,0.0
+gpt_4o_2024,Navie,mini-swe-agent,modification_ratio,490,489,-0.27622,0.0
+gpt_4o_2024,Navie,mini-swe-agent,test_ratio,490,456,-0.237096,0.0
+gpt_4o_2024,Navie,mini-swe-agent,utility_ratio,490,387,-0.034193,0.0
+gpt_4o_2024,Navie,mini-swe-agent,error_rate,490,471,-0.129917,0.0
+gpt_4o_2024,Navie,mini-swe-agent,cascade_rate,490,230,0.367347,0.0
+gpt_4o_2024,Navie,mini-swe-agent,repetition_rate,490,133,0.006295,0.0
+gpt_4o_2024,Navie,mini-swe-agent,mean_turns,490,488,85.661224,0.0
+gpt_4o_2024,SWE-Agent,mini-swe-agent,exploration_ratio,457,457,-0.101512,0.0
+gpt_4o_2024,SWE-Agent,mini-swe-agent,modification_ratio,457,451,0.157438,0.0
+gpt_4o_2024,SWE-Agent,mini-swe-agent,test_ratio,457,437,-0.076783,0.0
+gpt_4o_2024,SWE-Agent,mini-swe-agent,navigation_ratio,457,47,0.00509,4e-06
+gpt_4o_2024,SWE-Agent,mini-swe-agent,utility_ratio,457,449,0.021439,0.0
+gpt_4o_2024,SWE-Agent,mini-swe-agent,error_rate,457,453,0.159333,0.0
+gpt_4o_2024,SWE-Agent,mini-swe-agent,cascade_rate,457,243,0.461707,0.0
+gpt_4o_2024,SWE-Agent,mini-swe-agent,repetition_rate,457,194,0.1142,0.0
+gpt_4o_2024,SWE-Agent,mini-swe-agent,mean_turns,457,446,-23.183807,0.0

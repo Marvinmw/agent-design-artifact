@@ -1,0 +1,52 @@
+{
+  "total_comparisons": 54,
+  "fw_wins": 40,
+  "llm_wins": 14,
+  "fw_win_rate": 0.7407,
+  "types_covered": [
+    "type_2",
+    "type_3",
+    "type_4",
+    "type_5"
+  ],
+  "tracers_covered": [
+    "claude_3_5_sonnet",
+    "claude_4_sonnet",
+    "gpt_4o_2024"
+  ],
+  "per_type": {
+    "type_2": {
+      "total_comparisons": 9,
+      "fw_wins": 6,
+      "llm_wins": 3,
+      "fw_win_rate": 0.6667,
+      "median_fw_eta2": 0.2054,
+      "median_llm_eta2": 0.1721
+    },
+    "type_3": {
+      "total_comparisons": 18,
+      "fw_wins": 18,
+      "llm_wins": 0,
+      "fw_win_rate": 1.0,
+      "median_fw_eta2": 0.4833,
+      "median_llm_eta2": 0.1107
+    },
+    "type_4": {
+      "total_comparisons": 18,
+      "fw_wins": 8,
+      "llm_wins": 10,
+      "fw_win_rate": 0.4444,
+      "median_fw_eta2": 0.0927,
+      "median_llm_eta2": 0.0895
+    },
+    "type_5": {
+      "total_comparisons": 9,
+      "fw_wins": 8,
+      "llm_wins": 1,
+      "fw_win_rate": 0.8889,
+      "median_fw_eta2": 0.165,
+      "median_llm_eta2": 0.0169
+    }
+  },
+  "total_rows_including_nan": 54
+}

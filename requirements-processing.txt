@@ -1,0 +1,5 @@
+# Trajectory parsing and feature extraction
+-r requirements.txt
+PyYAML>=6.0
+scipy>=1.13
+scikit-learn>=1.5

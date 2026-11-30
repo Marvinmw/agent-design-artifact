@@ -1,0 +1,14 @@
+feature,n_models,i2,weighted_mean,fw_r2,llm_r2
+explore_ratio,123,90.4,0.0455,0.3606,0.1182
+modify_ratio,123,88.67,0.0324,0.3643,0.1383
+test_ratio,123,87.6,-0.0932,0.3838,0.3294
+error_rate,123,69.17,0.007,0.3549,0.2382
+cascade_rate,123,46.32,0.0484,0.4651,0.1804
+repetition_rate,123,81.35,0.0672,0.4066,0.1375
+mean_turns,123,91.87,0.3272,0.6577,0.0873
+cfg_motif_entropy,123,92.15,0.1714,0.5028,0.2041
+cfg_transition_entropy,123,91.77,0.2264,0.5355,0.1892
+cfg_self_loop_rate,123,85.32,0.1187,0.4569,0.1827
+cfg_revisit_rate,123,90.61,0.2649,0.4879,0.1867
+cfg_backtrack_rate,123,88.76,0.1573,0.4132,0.2048
+cfg_post_error_motif_ratio,123,70.67,-0.0209,0.3305,0.2587

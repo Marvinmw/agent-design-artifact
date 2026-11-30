@@ -1,0 +1,95 @@
+{
+ "resolved": {
+  "anova_cell_means": {
+   "C(framework)": {
+    "sum_sq": 0.09686,
+    "partial_eta2": 0.7099,
+    "F": 32.628,
+    "p": 7.792113151488546e-11
+   },
+   "C(model)": {
+    "sum_sq": 0.54962,
+    "partial_eta2": 0.9328,
+    "F": 138.853,
+    "p": 6.89244649674512e-23
+   },
+   "C(framework):C(model)": {
+    "sum_sq": 0.18621,
+    "partial_eta2": 0.8247,
+    "F": 15.681,
+    "p": 1.6038304293087207e-11
+   },
+   "_residual_sum_sq": 0.03958,
+   "_n_cells": 60
+  },
+  "mixed_model": {
+   "sd_task_intercept": 2.3152,
+   "framework_effect_spread": 1.1126,
+   "model_effect_spread": 0.492,
+   "interaction_spread": 1.2118,
+   "n_rows": 2400
+  }
+ },
+ "modifies_existing": {
+  "anova_cell_means": {
+   "C(framework)": {
+    "sum_sq": 1.60286,
+    "partial_eta2": 0.9062,
+    "F": 128.874,
+    "p": 1.352168395679476e-20
+   },
+   "C(model)": {
+    "sum_sq": 1.9915,
+    "partial_eta2": 0.9231,
+    "F": 120.09,
+    "p": 1.0099330125932698e-21
+   },
+   "C(framework):C(model)": {
+    "sum_sq": 0.74333,
+    "partial_eta2": 0.8176,
+    "F": 14.941,
+    "p": 3.4040635129425394e-11
+   },
+   "_residual_sum_sq": 0.16583,
+   "_n_cells": 60
+  },
+  "mixed_model": {
+   "sd_task_intercept": 0.5034,
+   "framework_effect_spread": 1.3101,
+   "model_effect_spread": 1.6063,
+   "interaction_spread": 1.1938,
+   "n_rows": 2400
+  }
+ },
+ "has_patch": {
+  "anova_cell_means": {
+   "C(framework)": {
+    "sum_sq": 0.46921,
+    "partial_eta2": 0.7246,
+    "F": 35.081,
+    "p": 2.781023129062882e-11
+   },
+   "C(model)": {
+    "sum_sq": 2.10298,
+    "partial_eta2": 0.9218,
+    "F": 117.924,
+    "p": 1.411154700256279e-21
+   },
+   "C(framework):C(model)": {
+    "sum_sq": 0.81569,
+    "partial_eta2": 0.8206,
+    "F": 15.246,
+    "p": 2.486787217957215e-11
+   },
+   "_residual_sum_sq": 0.17833,
+   "_n_cells": 60
+  },
+  "mixed_model": {
+   "sd_task_intercept": 0.4699,
+   "framework_effect_spread": 0.5411,
+   "model_effect_spread": 1.6994,
+   "interaction_spread": 1.4885,
+   "n_rows": 2400
+  }
+ }
+}

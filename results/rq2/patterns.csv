@@ -1,0 +1,8 @@
+pattern,n_models,weighted_mean,i2
+P1_navigate_before_modify,46,0.0208,54.47
+P2_moderate_exploration,117,0.0328,68.68
+P3_shorter_cascades,112,0.0559,51.41
+P4_early_recovery,115,-0.0008,59.96
+P5_shorter_trajectory,107,0.161,87.96
+P6_low_late_entropy,105,-0.0135,71.08
+P7_test_after_modify,99,0.0367,79.45
